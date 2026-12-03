@@ -494,7 +494,6 @@ export function drawTitle(c, game) {
   c.restore();
 
   text(c, GAME_NAME, w / 2, 84, 64, 900, '#ffffff', 'center');
-  text(c, 'THREE TRACKS · FOUR CARS · EIGHT DRIVERS · THREE LAPS', w / 2, 116, 15, 700, '#9fb4c8', 'center');
 
   // Track cards.
   text(c, 'TRACK', 60, 168, 15, 800, '#ffd23f');
